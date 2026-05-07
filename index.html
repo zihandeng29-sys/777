@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WIRED TOKYO TAICHUNG | ARCHITECTURAL HONESTY</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Epilogue:ital,wght@0,300;0,400;0,500;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        .neo-shadow {
+            box-shadow: 8px 8px 0px 0px #000000;
+        }
+        .neo-shadow-sm {
+            box-shadow: 4px 4px 0px 0px #000000;
+        }
+        .neo-shadow-hover:active {
+            transform: translate(4px, 4px);
+            box-shadow: 0px 0px 0px 0px #000000;
+        }
+        .ticker-scroll {
+            white-space: nowrap;
+            display: inline-block;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#000000",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "surface-container-low": "#f4f3f3",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#e3e2e2",
+                        "background": "#f9f9f9",
+                        "on-secondary-container": "#616363",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "tertiary": "#000000",
+                        "outline": "#7e7576",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "secondary-fixed": "#e2e2e2",
+                        "surface": "#f9f9f9",
+                        "surface-bright": "#f9f9f9",
+                        "on-primary-fixed": "#1b1b1b",
+                        "secondary-container": "#dfe0e0",
+                        "on-surface-variant": "#4c4546",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#1b1b1b",
+                        "on-primary-container": "#848484",
+                        "surface-dim": "#dadada",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1a1c1c",
+                        "tertiary-container": "#1b1c1c",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "outline-variant": "#cfc4c5",
+                        "primary-fixed": "#e2e2e2",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-surface": "#1a1c1c",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-variant": "#e2e2e2",
+                        "error": "#ba1a1a",
+                        "secondary": "#5d5f5f",
+                        "inverse-surface": "#2f3131",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-fixed-variant": "#454747",
+                        "surface-tint": "#5e5e5e",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#848484"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "container-max": "1440px",
+                        "margin": "40px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-lg": ["Epilogue"],
+                        "display-xl": ["Space Grotesk"],
+                        "label-bold": ["Space Grotesk"],
+                        "body-md": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "headline-lg": ["64px", {"lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "500"}],
+                        "display-xl": ["120px", {"lineHeight": "100px", "letterSpacing": "-0.05em", "fontWeight": "700"}],
+                        "label-bold": ["14px", {"lineHeight": "16px", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-primary font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-background border-b-4 border-primary">
+<div class="flex justify-between items-center w-full px-margin py-6 max-w-container-max mx-auto">
+<div class="font-display-xl text-headline-md font-black text-primary italic -rotate-2">
+                WIRED TOKYO
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+    <a class="font-headline-md text-headline-md uppercase tracking-tighter text-primary border-b-4 border-primary pb-1" href="#intro">介紹</a>
+    <a class="font-headline-md text-headline-md uppercase tracking-tighter text-secondary opacity-70 hover:bg-primary hover:text-on-primary transition-all duration-75" href="#menu">菜單</a>
+    <a class="font-headline-md text-headline-md uppercase tracking-tighter text-secondary opacity-70 hover:bg-primary hover:text-on-primary transition-all duration-75" href="#vibe">氛圍</a>
+    <a class="font-headline-md text-headline-md uppercase tracking-tighter text-secondary opacity-70 hover:bg-primary hover:text-on-primary transition-all duration-75" href="https://maps.app.goo.gl/YPJj8awTwHzqfg9g8" target="_blank">聯絡我們</a>
+</div>
+<button onclick="window.open('https://maps.app.goo.gl/YPJj8awTwHzqfg9g8', '_blank')" class="bg-surface border-2 border-primary px-6 py-2 font-label-bold uppercase neo-shadow-sm neo-shadow-hover">立即訂位</button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center justify-center px-margin py-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-30" data-alt="A cinematic, low-angle shot of a high-end neo-brutalist restaurant interior in Taichung. The space features raw concrete textures, exposed structural beams, and sharp geometric furniture in black and white. The lighting is high-contrast, casting long dramatic shadows across the polished grey floors, creating an atmosphere of architectural honesty and avant-garde luxury." src="https://lh3.googleusercontent.com/aida/ADBb0ujfONWpQhy5B-N36kk1BNnwE_hG0vohTvweSnWGOT_UU4qVTrdYa5nXSl8n5Zm741FYdolGIiuEPsejOs2XZOfN2NdR8JLUAlzwib5DMTixUuykiXfKH5Rv69JqciLDsA17Ka8sSKs-JhHDD9V98Z6H4h4R2tG8FOnUObVgFxXN56PFsyIgWJdZ5df0DbOopPogW_JJIDe9J5EjZbW5L2PkRqh2SlAQVi9ms485lcjheML4FHJxjkcxXU7aYBABRUCLvehu5I1C"/>
+</div>
+<div class="relative z-10 text-center max-w-6xl">
+<h1 class="font-display-xl text-display-xl md:text-[200px] leading-none uppercase -rotate-3 mb-8 bg-primary text-on-primary p-4 inline-block tracking-tighter">
+                    WIRED TOKYO
+                </h1>
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 mt-12 text-left">
+<p class="font-headline-md text-headline-md max-w-md bg-background p-6 border-4 border-primary neo-shadow">當文化與料理在此匯聚。台中建築的新地標。</p>
+<div class="self-end rotate-1 translate-y-20 hidden lg:block">
+<div class="w-80 h-80 border-4 border-primary p-4 bg-surface-container-high neo-shadow">
+<img class="w-full h-full object-cover grayscale" data-alt="A close-up of a perfectly plated fusion dish at Wired Tokyo. The composition is minimalist and sharp, featuring a dark ceramic plate with vibrant textures. The lighting is focused and dramatic, highlighting the structural integrity of the food. The background is a blurry blend of dark restaurant tones and books on a shelf." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsUD73gdUv-xrDLBPFv6llxvZMbeYand-lkjF-W6ShXOBZiiHBKMSDBvtFUSPQN_yVYQNvvGVvGY5J6N_-Z5meGaF6afrnaEvBNtmgdxv-HsV0HWGrVgVsqyraKx11Z8u_nBsVVFtQRKMuQP0sVNGf0A8zlK-DWSMD3xD3bziClcclJmC4cSj7WE6Xbq2Q5WBvlanHaFWDMGq7BAr5rX3_Upxael2sFjl7TdOIzq3nBeZO_YmB-39eJi6-4TxVUaxPHLfMh5C5Ed0"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Ticker -->
+<div class="bg-primary text-on-primary py-4 border-y-4 border-primary overflow-hidden">
+<div class="ticker-scroll flex gap-20 animate-marquee">
+<span class="font-display-xl text-headline-md uppercase italic">建築的坦誠 — 現正供應 — 書店氛圍 — 台中核心 — 建築的坦誠 — 現正供應 — 書店氛圍 — 台中核心 —</span>
+</div>
+</div>
+<!-- Intro Section -->
+<section id="intro" class="px-margin py-32 grid grid-cols-1 md:grid-cols-12 gap-12 items-center bg-surface">
+<div class="md:col-span-7 relative">
+<h2 class="font-headline-lg text-headline-lg mb-12 transform -skew-x-12 bg-primary text-on-primary inline-block px-4">加入這場匯聚</h2>
+<div class="space-y-8 font-body-lg text-body-lg max-w-xl">
+<p class="border-l-8 border-primary pl-6">結合了蔦屋書店與都市咖啡館文化，WIRED TOKYO 台中店徹底打破平庸。我們去除多餘的裝飾，展現材料與動線的原初之美。</p>
+<p class="italic text-secondary">一個為知性旅者與味蕾反叛者設計的空間。置身於萬卷藏書之中，享受對食材本源充滿敬意的料理。</p>
+</div>
+</div>
+<div class="md:col-span-5">
+<div class="border-4 border-primary p-2 rotate-2 neo-shadow">
+<img class="w-full grayscale" data-alt="An outdoor terrace at Wired Tokyo Taichung, featuring modern seating under large sun umbrellas with the city's architectural skyline in the background, presented in high-contrast grayscale." src="https://lh3.googleusercontent.com/aida/ADBb0uiQ4b1G23fJjU12lTRxBfM7vb1UESZJZ7d-80jDN8NB-_OMMttcKvf40ddWSodKpTZ8U1SgW7RBTdK9QZ0FCFvyC__aRi8iacs3IWWF420hSb2Gf-J6u-VwToEvHG6bUrdFnhXA_---njegPz9bmMzn3_G9VnFQ_r-WyZWqTqGXBWTidPSovbVgYHBibVCTZQ8E-5h7Auu1XticMQf7PpoGn55yUxUIePcoxwNyaQXOFKVi8Q1n0uSGgV1KrZSNzbWgM33H6rIwbw"/>
+</div>
+</div>
+</section>
+<!-- Menu Grid Section -->
+<section id="menu" class="px-margin py-32 bg-background">
+<div class="flex justify-between items-end mb-24">
+<h2 class="font-display-xl text-headline-lg uppercase leading-none">加入這場匯聚</h2>
+<div class="text-right hidden md:block">
+<span class="font-label-bold uppercase block">精選推薦</span>
+<span class="font-headline-md text-headline-md">NO. 001 - 004</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Dish 1 -->
+<div class="group relative bg-white border-4 border-primary p-4 neo-shadow -rotate-1 hover:rotate-0 transition-transform duration-300">
+<div class="aspect-square overflow-hidden mb-6 border-2 border-primary">
+<img class="w-full h-full object-cover group-hover:grayscale-0 transition-all" data-alt="A gourmet pasta dish served on a black geometric plate. The photo is styled like a fashion editorial, with high-key lighting and sharp edges. The aesthetic is neo-brutalist, prioritizing the raw form of the ingredients against a minimal, textured background." src="https://lh3.googleusercontent.com/aida/ADBb0uj1k6xQp0Sfd6yymbYeHIIE-BNA0nUbquRDhtcz9kXz79yGh0Sp1IXo5KT2hAA0Iq6bq_hV2mhezb6167WKra7Ed9NKdB3BfYplyJS-75JtHerY3dTwL2jNHMQ_DTd9gcF6cD7WXrX86f1MwNEEpKPninGe6V_nDUAd1QG-irzA5-GeUVf-_OeeU43_msH7oyVYEYd1k-9YMkrd3nO378vKPiEbPDeWN7CkVufhsrj0kSYzc3dzqL7pcbiJJVc8a88gp9Xm5bwf"/>
+</div>
+<h3 class="font-headline-md text-headline-md uppercase mb-2">生火腿酪梨披薩</h3>
+<div class="font-display-xl text-headline-md font-bold text-primary">NT$ 420</div>
+<div class="absolute top-0 right-0 bg-primary text-on-primary px-3 py-1 font-label-bold uppercase">SIGNATURE</div>
+</div>
+<!-- Dish 2 -->
+<div class="group relative bg-white border-4 border-primary p-4 neo-shadow rotate-2 hover:rotate-0 transition-transform duration-300">
+<div class="aspect-square overflow-hidden mb-6 border-2 border-primary">
+<img class="w-full h-full object-cover group-hover:grayscale-0 transition-all" data-alt="A minimalist plate of seared scallops with a charcoal-infused sauce. The composition is stark and off-center, reflecting the 'Controlled Chaos' layout philosophy. The lighting highlights the glistening textures of the seafood against a dark, matte surface." src="https://lh3.googleusercontent.com/aida/ADBb0ujGcnEDB6Z_7y411Ji8N6KVmrsepAbGKFiGYW16QzEZOBrHoKXYoSJsGVaLuVSrsP5vxAQMPOVtAc3kMubKnOtf3NN6YdcwYj_qfDp2P1EWnttGcfGdslIWtcdYtBLwuXqyAkxY3Imu4WUhTJ9hhJq3W889vrTSDmbsmPAcCTZAvxZY88VensVs-FZMZ2G3iGqj2PsFydnDyW2MZZ27sTsaslgZPcXYi0ogmE8WgxtX87ZFJ4x_x_iGCJJ8Z6B1OXdua78c90dkxg"/>
+</div>
+<h3 class="font-headline-md text-headline-md uppercase mb-2">水果法式吐司</h3>
+<div class="font-display-xl text-headline-md font-bold text-primary">NT$ 380</div>
+</div>
+<!-- Dish 3 -->
+<div class="group relative bg-white border-4 border-primary p-4 neo-shadow -rotate-2 hover:rotate-0 transition-transform duration-300">
+<div class="aspect-square overflow-hidden mb-6 border-2 border-primary">
+<img class="w-full h-full object-cover group-hover:grayscale-0 transition-all" data-alt="An artisan dessert featuring geometric chocolate shapes and a white cream base. The shot is captured from a top-down perspective, emphasizing the blueprint-like design of the dish. High-contrast lighting creates strong shadows, mirroring the UI's neo-brutalist style." src="https://lh3.googleusercontent.com/aida/ADBb0uhDZzb-BUO6c-7BdrxTJ-MbJCdlYV-_u9dGVS7X6-6knvZ72jw4_gWAxyDO1pP1Nq1cPiqJrNBa4UfDqnYRZ7a_hDBVRFrHYlhtMzwY1QPXCR9CKZ5FvGx2yprN6-jTOsb4uAcD9KVC-hafFT_9zRi4fRTDeNub4cLRGoEg1t-HTYigBjRuy8gKSDhGf2_E-7UkpAW4bisqy7UK2A12UvdTUQ-w9NWPIVPgSp45va_5jsZ4lh0ij4S__0Fm5JfGHaXjkPYblZ1QOg"/>
+</div>
+<h3 class="font-headline-md text-headline-md uppercase mb-2">火腿凱撒沙拉</h3>
+<div class="font-display-xl text-headline-md font-bold text-primary">NT$ 340</div>
+</div>
+<!-- Dish 4 -->
+<div class="group relative bg-white border-4 border-primary p-4 neo-shadow rotate-1 hover:rotate-0 transition-transform duration-300">
+<div class="aspect-square overflow-hidden mb-6 border-2 border-primary">
+<img class="w-full h-full object-cover group-hover:grayscale-0 transition-all" data-alt="A crafted cocktail in a heavy crystal glass, placed on a raw concrete surface. The drink is transparent with a single, perfectly clear ice cube. The lighting is sharp and industrial, creating a moody, high-end atmosphere consistent with a Taichung cultural hub." src="https://lh3.googleusercontent.com/aida/ADBb0ujwzgU2vz7-Fiup3WSZY9UFADVnSxs3wU3YcCuuoNjYWmduYXh08KXcxfuXMxpAPZcdBlF8fUAV3ctuJDJBmH8Du6WbEEI9dzEjsMJGJKqjziyfxe1-pGX5ted8-1ZeQg665pz9PfO3JYO9bdmNT7CB-y_NIeLpGj2_ORQLjX0Y1v2nVW6RdYXycr1lLDc5rG2wLV23I7OMddbz5lvrSM_iPmjPu81aWhtG-Fcu9S99LuAxpGjQKhANycgDoehYsYuAe557iQ7RDQ"/>
+</div>
+<h3 class="font-headline-md text-headline-md uppercase mb-2">生火腿水果沙拉</h3>
+<div class="font-display-xl text-headline-md font-bold text-primary">NT$ 280</div>
+</div>
+</div>
+</section>
+<!-- Interior Focus Section -->
+<section id="vibe" class="py-32 bg-primary text-on-primary">
+<div class="px-margin flex flex-col md:flex-row gap-20">
+<div class="md:w-1/3">
+<h2 class="font-display-xl text-headline-lg uppercase leading-none mb-8">空間美學</h2>
+<p class="font-body-lg text-body-lg opacity-80 mb-12">由世界級建築師設計，台中店擁有超過 10,000 本精心挑選的藏書，完美融入用餐環境。</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 border-b border-on-primary/30 pb-4">
+<span class="material-symbols-outlined text-headline-md">book</span>
+<span class="font-label-bold uppercase">跨界書店整合</span>
+</div>
+<div class="flex items-center gap-4 border-b border-on-primary/30 pb-4">
+<span class="material-symbols-outlined text-headline-md">architecture</span>
+<span class="font-label-bold uppercase">粗野主義清水混凝土設計</span>
+</div>
+<div class="flex items-center gap-4 border-b border-on-primary/30 pb-4">
+<span class="material-symbols-outlined text-headline-md">event_seat</span>
+<span class="font-label-bold uppercase">120 席寬敞空間</span>
+</div>
+</div>
+</div>
+<div class="md:w-2/3 grid grid-cols-2 gap-4">
+<div class="bg-white p-2 -rotate-1">
+<img class="w-full h-64 object-cover grayscale" data-alt="An interior shot of the Wired Tokyo dining area, showing long communal tables and sleek industrial lighting. The walls are lined with floor-to-ceiling bookshelves. The lighting is high-contrast, creating a bright and airy yet sophisticated modern bistro atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA20d1zh8eu3zYHrxPxN5Q9LJZsisksPS5_FQh5bBefHFiCvqqkhbPNanpggchq39JOY7PNL8YNTMnKjOXEnrp8PoXpcFnFa68lli3a7mBAT4A60OBZSI4xOUG7Vo2qLbidC0QcCQCgM3w3FPdcasa0mB29POXLrv5ypAQRtdOoyojMIM92F1-HvTnBDcXzWFChAFbrfa1F1_nrh-Z7BudwnEgDV38JN7kYSIYurpjQSKQOLtE4-WzeeINycMxca4JPTWLvnLkuZN0"/>
+</div>
+<div class="bg-white p-2 rotate-3 translate-y-12">
+<img class="w-full h-64 object-cover grayscale" data-alt="A detail shot of the architectural elements: raw concrete pillars meeting glass partitions. The furniture is minimalist, with sharp lines and hard edges. The palette is strictly black, white, and grey, reflecting the brand's commitment to architectural honesty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYR7fDWX3MSAt7-Dv5jQhb8Fov5vok3KWH7pDi92lawfkCP17IE6wzOiAJgnCU6rVi76uKZfzSrsQAoyrRH5zUBFs_OLEpoxIq_9kJuSUIKrNrrw7zGWoHw5tLVYjjtDQHJWdezJQDElq69MzvULb58C9nsxZ4QkRdgcJS5i_3jSZ-u5Dt-ehK1VnRdnoRwtxgwnllBW9VW0h4OeX4ks7InjRZcQv3H2zeR1YF8QIdJuMRsDV_Cbf3nljxgxt0Rivy2D8AEvybAfA"/>
+</div>
+<div class="col-span-2 bg-white p-2 -rotate-2 mt-16">
+<img class="w-full h-96 object-cover" data-alt="A warm, high-contrast interior shot of Wired Tokyo Taichung showing the signature ring light fixture, wooden ceiling slats, and patrons dining in a sophisticated neo-brutalist environment with views of the greenery outside." src="https://lh3.googleusercontent.com/aida/ADBb0uikjSUTzGq5_iEaC9lts3IznuDQ8_9NaxJ-uhGMKutqKlF69rQPGcKCvdUSBKFH726zjNFW2f4C2B32cfPbMovBr4somUbkVZwvC4YBPdCFB9Eh034anqGvEvRdQC-Rcr2ZK2BgEDisNFBRWVgBcrg_L0OuGhvjxD8-Z8cI0qzhyDY1C5d7PjPApWSsaeV8AaN8Rwce6yYvHEq2-3zDF0MLORhzcNfKFOBsIfZTBiuIpLhHr8Bjrh5ys7MElQ0bcQ9QzDvOSdpnIw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-margin py-32 flex flex-col items-center justify-center text-center">
+<h2 class="font-display-xl text-headline-lg md:text-[100px] uppercase mb-12 tracking-tighter">加入這場匯聚</h2>
+<div class="flex flex-wrap justify-center gap-8">
+<button onclick="window.open('https://maps.app.goo.gl/YPJj8awTwHzqfg9g8', '_blank')" class="bg-primary text-on-primary px-12 py-6 font-headline-md uppercase neo-shadow-sm neo-shadow-hover border-4 border-primary">預約席次</button>
+<button onclick="document.getElementById('menu').scrollIntoView({behavior: 'smooth'})" class="bg-background text-primary px-12 py-6 font-headline-md uppercase neo-shadow-sm neo-shadow-hover border-4 border-primary">查看完整菜單</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-surface-container-highest border-t-4 border-primary">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin py-margin w-full gap-8">
+<div class="font-display-xl text-headline-md text-on-primary">
+                WIRED TOKYO
+            </div>
+<div class="text-center md:text-left">
+<div class="font-label-bold uppercase text-on-primary mb-2">位置</div>
+<p class="font-body-md text-on-primary-container">台中市西屯區台灣大道二段 480 號</p>
+<div class="mt-4 font-label-bold uppercase text-on-primary">聯絡方式</div>
+<p class="font-body-md text-on-primary-container">+886 4 2253 3636</p>
+</div>
+<div class="flex flex-col items-center md:items-end gap-4">
+<div class="flex gap-6"><a class="font-label-bold text-on-primary uppercase hover:italic underline" href="#">隱私政策</a><a class="font-label-bold text-on-primary uppercase hover:italic underline" href="#">服務條款</a><a class="font-label-bold text-on-primary uppercase hover:italic underline" href="#">媒體報導</a></div>
+<div class="font-label-bold text-on-primary uppercase text-sm mt-8 opacity-60">© 2024 WIRED TOKYO TAICHUNG. 建築的坦誠。</div>
+</div>
+</div>
+</footer>
+</body></html>
